@@ -1,11 +1,12 @@
 apt install unixODBC unixODBC-dev odbc-mariadb 
+`
 /etc/odbcinst.ini
 [MariaDB]
 Driver=libmaodbc.so
 Description=MariaDB Connector/ODBC(Unicode)
 Threading=0
 UsageCount=1
-
+`
 /etc/odbc.ini
 Description           = MariaDB connection to 'asterisk' database
 Driver                = MariaDB
